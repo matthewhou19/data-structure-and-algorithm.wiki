@@ -1,2 +1,2 @@
 # Data Structures
-* Array
+* [Array](array)
