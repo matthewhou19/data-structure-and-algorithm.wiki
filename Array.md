@@ -1,4 +1,4 @@
-# Array in data structure and algorithms
+
 
 ## concepts
 
