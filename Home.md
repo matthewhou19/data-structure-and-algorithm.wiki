@@ -1,3 +1,2 @@
-# programing language
-* Java
-> * Array
+# Data Structures
+* Array
