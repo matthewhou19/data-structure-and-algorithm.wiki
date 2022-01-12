@@ -1,4 +1,4 @@
-> # Linked List in Data structure
+> # Linked List
 
 ## Concept
 
