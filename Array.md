@@ -79,7 +79,7 @@ class Solution {
         } else {
                 break;
             }
-      
+    
     }}
 }
 ```
@@ -174,7 +174,7 @@ class Solution {
         //读取循环
         while(n < nums.length) {
             if (nums[n] == nums[i]) {
-           
+         
                 n++;
             } else {
         //不一样时才写入
@@ -277,10 +277,50 @@ class Solution {
 }
 ```
 
+
+
+### 用 array 代表Direction
+
+```java
+class Solution {
+    public void wallsAndGates(int[][] rooms) {
+        // 四个方向
+        int[][] directions = new int[][]{{1, 0},{0, 1}, {-1, 0}, {0, -1}};
+        Queue<int[]> q = new LinkedList<int[]>();
+        int GATE = 0;
+        int INF = Integer.MAX_VALUE;
+        int m = rooms.length;
+        int n = rooms[0].length;
+        for (int i = 0; i < m; i++) {
+            for(int j = 0; j < n; j++) {
+                if (rooms[i][j] == GATE) {
+                    q.add(new int[]{i, j});
+                }
+            }
+        }
+        while(!q.isEmpty()){
+            int[] curr = q.poll();
+            for (int[] direction : directions) {
+                // 每一个新方向迈出一步后的index
+                int row = curr[0] + direction[0];
+                int col = curr[1] + direction[1];
+                if (row >= 0 && col >= 0 && row < m && col < n) {
+                    if(rooms[row][col] == INF) {
+                        rooms[row][col] = rooms[curr[0]][curr[1]] + 1;
+                        q.add(new int[]{row, col});
+                    }
+                }
+            }
+        } 
+    }
+}
+```
+
 ### 留存信息
 
 - 一个格子留存两个 整数的信息   a * n + b = x  , 利用x除以a的余数和商来获取信息
 - 一个格子里的整数，既要标记格子，又要
+
 
 ### 待解决问题
 
