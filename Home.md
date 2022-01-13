@@ -1,5 +1,5 @@
 # Data Structures
 
 * [Array](Array)
-* [Linked List](LinkedList)
+* [Linked List](Linked-List)
 *
