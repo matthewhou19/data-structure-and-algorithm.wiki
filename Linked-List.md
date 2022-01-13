@@ -1,5 +1,3 @@
-> # Linked List
-
 ## Concept
 
 - Similar to the array, the linked list is also a `linear` data structure.
