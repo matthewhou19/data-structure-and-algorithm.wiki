@@ -282,6 +282,7 @@ class Solution {
 ### 用 array 代表Direction
 
 ```java
+///286. Walls and Gates
 class Solution {
     public void wallsAndGates(int[][] rooms) {
         // 四个方向
