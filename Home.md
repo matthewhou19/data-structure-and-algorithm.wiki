@@ -3,6 +3,6 @@
 * [Array](Array)
 * [Linked List](Linked-List)
 * [Binary Tree](binary-tree)
-* [Linked List](LinkedList) | [Singly Linked List](Linked-List#singly-linked-list) | [Doubly Linked List](Linked-List#doubly-linked-listIst)
+* [Linked List](LinkedList) | [Singly Linked List](Linked-List#singly-linked-list) | [Doubly Linked List](Linked-List#doubly-linked-list)
 *
 *
