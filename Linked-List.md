@@ -199,6 +199,6 @@ public static ListNode findMiddelPointOfSingleList(ListNode head){
 
 ### Rotate right
 
-### Two Pionter
+### Two Pointer
 
 708. Insert into a Sorted Circular Linked List
