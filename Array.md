@@ -1,22 +1,18 @@
-
-
 ## concepts
 
 - array 的比喻，光盘盒
-    
-    [Account Login - LeetCode](https://leetcode.com/explore/learn/card/fun-with-arrays/521/introduction/3221/)
-    
-- What is an Array
-    
-    > An Array is a collection of items. The items could be integers, strings, DVDs, games, books—anything really. The items are stored in neighboring (contiguous) memory locations. Because they're stored together, checking through the entire collection of items is straightforward.
-    > 
-- An Array must be set up with certain capacity when it is created. Because computer will reserve memory for the whole Array spaces whether you use all of them or not.
 
+  [Account Login - LeetCode](https://leetcode.com/explore/learn/card/fun-with-arrays/521/introduction/3221/)
+- What is an Array
+
+  > An Array is a collection of items. The items could be integers, strings, DVDs, games, books—anything really. The items are stored in neighboring (contiguous) memory locations. Because they're stored together, checking through the entire collection of items is straightforward.
+  >
+- An Array must be set up with certain capacity when it is created. Because computer will reserve memory for the whole Array spaces whether you use all of them or not.
 - Array 具有三个特性
-    - capacity was set up when array was created
-    - data type was certain when array was created
-    - all the elements in array was stored in neigboring memory locations
-    
+
+  - capacity was set up when array was created
+  - data type was certain when array was created
+  - all the elements in array was stored in neigboring memory locations
 
 ## Operation
 
@@ -25,26 +21,26 @@
 [Account Login - LeetCode](https://leetcode.com/explore/learn/card/fun-with-arrays/525/inserting-items-into-an-array/3244/)
 
 1. Inserting a new element at the end of the Array.
-    
-    只需要用一个外部variable记录数组的有效位置
-    
+
+   只需要用一个外部variable记录数组的有效位置
 2. Inserting a new element at the beginning of the Array.
 3. Inserting a new element at any given index inside the Array.
-    
-    后两种则需要数组整列后移,详见算法中整列后移
-    
+
+   后两种则需要数组整列后移,详见算法中整列后移
 
 ### Delete
 
 1. Deleting the last element of the Array.
-    1. 只需要用一个外部variable记录数组的有效位置
+
+   1. 只需要用一个外部variable记录数组的有效位置
 2. Deleting the first element of the Array.
 3. Deletion at any given index.
-    
-    后两种则需要数组整列前移,详见算法中整列前移
-    
+
+   后两种则需要数组整列前移,详见算法中整列前移
 
 ### Array in java
+
+[Array in java](https://github.com/matthewhou19/Java/wiki/Array-#array-in-java)
 
 ### Array in Python
 
@@ -83,7 +79,7 @@ class Solution {
         } else {
                 break;
             }
-        
+      
     }}
 }
 ```
@@ -178,7 +174,7 @@ class Solution {
         //读取循环
         while(n < nums.length) {
             if (nums[n] == nums[i]) {
-             
+           
                 n++;
             } else {
         //不一样时才写入
