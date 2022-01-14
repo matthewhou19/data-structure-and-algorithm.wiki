@@ -1,13 +1,19 @@
 # Data Structures
 
-* [Array](Array)
+## Linear 
+
+## * [Array](Array)
+
 * [ArrayList](ArrayList)
 * [Binary Tree](binary-tree)
 * [Queue](queue)
 * [Linked List](Linked-List) | [Singly Linked List](Linked-List#singly-linked-list) | [Doubly Linked List](Linked-List#doubly-linked-list)
   * [Algorithms](Linked-List#algorithms) | [Sentinel](Linked-list#sentinel) | [Find the Middel point](Linked-List#Find-the-middle-point) | [Reverse](Linked-List#Reverse) | [Rotate-right](Linked-List#rotate-right) | [Two Pointer](Linked-List#two-pointer)
-*
-*
+
+
+## Graph / Tree
+
+* [Two Dimensional Array](2D-Array)
 
 # Alogorithms
 
@@ -18,10 +24,9 @@
   * 142.Linked List Cycle II
 *
 
-## Array 
+## Array
 
 * [double array to symbol the direction](Array#用-array-代表Direction)
-
 
 ## Graph and Tree
 
