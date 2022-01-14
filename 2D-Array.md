@@ -13,7 +13,6 @@ System.out.println("Example I:");
         printArray(b);
 ```
 
-
 # Built in structure
 
 In some languages, the multidimensional array is actually `implemented internally as a one-dimensional array` while in some other languages, there is `actually no multidimensional array` at all.
@@ -22,4 +21,4 @@ In some languages, the multidimensional array is actually `implemented internall
 
 **C++ stores the two-dimensional array as a one-dimensional array.**
 
-![1642198587817.png](image/2D Array/1642198587817.png)
+![1642198785131.png](image/2D-Array/1642198785131.png)
