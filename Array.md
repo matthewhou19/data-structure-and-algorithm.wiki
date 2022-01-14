@@ -8,11 +8,12 @@
   > An Array is a collection of items. The items could be integers, strings, DVDs, games, books—anything really. The items are stored in neighboring (contiguous) memory locations. Because they're stored together, checking through the entire collection of items is straightforward.
   >
 - An Array must be set up with certain capacity when it is created. Because computer will reserve memory for the whole Array spaces whether you use all of them or not.
-- Array 具有三个特性
+- Array 具有四个特性
 
   - capacity was set up when array was created
   - data type was certain when array was created
   - all the elements in array was stored in neigboring memory locations
+  - elements can be `accessed randomly` since each element in the array can be identified by an array `index`.
 
 ## Operation
 
