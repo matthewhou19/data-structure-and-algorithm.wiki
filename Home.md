@@ -23,6 +23,6 @@
 * [double array to symbol the direction](Array#用-array-代表Direction)
 
 
-## Graph and
+## Graph and Tree
 
 * [BFS](Bfs)
