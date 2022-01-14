@@ -1,7 +1,7 @@
 # Data Structures
 
 * [Array](Array)
-*
+* [ArrayList](ArrayList)
 * [Binary Tree](binary-tree)
 * [Queue](queue)
 * [Linked List](Linked-List) | [Singly Linked List](Linked-List#singly-linked-list) | [Doubly Linked List](Linked-List#doubly-linked-list)
