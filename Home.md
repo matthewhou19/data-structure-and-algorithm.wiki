@@ -2,7 +2,7 @@
 
 ## Linear 
 
-## * [Array](Array)
+* [Array](Array)
 
 * [ArrayList](ArrayList)
 * [Binary Tree](binary-tree)
