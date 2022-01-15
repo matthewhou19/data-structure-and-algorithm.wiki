@@ -1,15 +1,14 @@
 # Data Structures
 
-## Linear 
+## Linear
 
 * [Array](Array)
-
 * [ArrayList](ArrayList)
 * [Binary Tree](binary-tree)
 * [Queue](queue)
 * [Linked List](Linked-List) | [Singly Linked List](Linked-List#singly-linked-list) | [Doubly Linked List](Linked-List#doubly-linked-list)
-  * [Algorithms](Linked-List#algorithms) | [Sentinel](Linked-list#sentinel) | [Find the Middel point](Linked-List#Find-the-middle-point) | [Reverse](Linked-List#Reverse) | [Rotate-right](Linked-List#rotate-right) | [Two Pointer](Linked-List#two-pointer)
 
+  * [Algorithms](Linked-List#algorithms) | [Sentinel](Linked-list#sentinel) | [Find the Middel point](Linked-List#Find-the-middle-point) | [Reverse](Linked-List#Reverse) | [Rotate-right](Linked-List#rotate-right) | [Two Pointer](Linked-List#two-pointer)
 
 ## Graph / Tree
 
@@ -31,3 +30,9 @@
 ## Graph and Tree
 
 * [BFS](Bfs)
+
+
+## Dynamic Programming
+
+
+118. Pascal's Triangle
