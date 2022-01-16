@@ -74,3 +74,35 @@ public class Main {
     }
 }
 ```
+
+# StringBuilder
+
+[Oracle Documentation](https://docs.oracle.com/javase/7/docs/api/java/lang/StringBuilder.html)
+
+## Constructor
+
+* **[StringBuilder](https://docs.oracle.com/javase/7/docs/api/java/lang/StringBuilder.html#StringBuilder())** ()
+* **[StringBuilder](https://docs.oracle.com/javase/7/docs/api/java/lang/StringBuilder.html#StringBuilder(java.lang.CharSequence))** ([CharSequence](https://docs.oracle.com/javase/7/docs/api/java/lang/CharSequence.html "interface in java.lang") seq)
+* **[StringBuilder](https://docs.oracle.com/javase/7/docs/api/java/lang/StringBuilder.html#StringBuilder(int))** (int capacity)
+* **[StringBuilder](https://docs.oracle.com/javase/7/docs/api/java/lang/StringBuilder.html#StringBuilder(java.lang.String))** ([String](https://docs.oracle.com/javase/7/docs/api/java/lang/String.html "class in java.lang") str)
+
+## Method
+
+* append(String)
+* append(char[])
+* append(char)
+* append(CharSequence s, int start, int end)
+* **[append](https://docs.oracle.com/javase/7/docs/api/java/lang/StringBuilder.html#append(char[],%20int,%20int))** (char[] str, int offset, int len)
+* capacity()
+* charAt(int index)
+* delete(int start, int end)
+* deleteCharAt(int index)
+* indexOf(String)
+* **[insert](https://docs.oracle.com/javase/7/docs/api/java/lang/StringBuilder.html#insert(int,%20java.lang.String))** (int offset, [String](https://docs.oracle.com/javase/7/docs/api/java/lang/String.html "class in java.lang") str)
+* length()
+* reverse()
+* replace(int start, int end, String str)
+* setCharAt()
+* substring(int start)
+* substring(int start, int end)
+* toString()
