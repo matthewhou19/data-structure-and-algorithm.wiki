@@ -3,6 +3,7 @@
 ## Linear
 
 * [Array](Array)
+* [String](string)
 * [ArrayList](ArrayList)
 * [Binary Tree](binary-tree)
 * [Queue](queue)
