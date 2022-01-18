@@ -2,12 +2,11 @@
 
 A string is actually an array of `unicode characters`. You can perform almost all the operations we used in an array.
 
-
 # Property
 
 ## Compare Function
 
-In C++ 
+In C++
 
 However, there is a problem:
 
@@ -27,14 +26,12 @@ It depends on the answer to the question:
         System.out.println("s1 and s3: " + (s1.compareTo(s3) == 0));
 ```
 
-
 ## Mutable or Immutable
 
 `Immutable` means that you can't change the content of the string once it's initialized.
 
 1. In some languages (like C++), the string is `mutable`. That is to say, you can modify the string just like what you did in an array.
 2. In some other languages (like Java), the string is `immutable`. This feature will bring several problems. We will illustrate the problems and solutions in the next article.
-
 
 You should be aware of `the time complexity` of these built-in operations.
 
@@ -43,6 +40,11 @@ For instance, if the length of the string is `N`, the time complexity of both fi
 Also, in languages which the string is immutable, you should be careful with the concatenation operation (we will explain this in next article as well).
 
 Never forget to take the time complexity of built-in operations into consideration when you compute the time complexity for your solution.
+
+# String method
+
+* trim() return a string withoud space character at the head and tail
+* split("")   may return empty string in the array !!!
 
 
 # Alternative
