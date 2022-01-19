@@ -36,6 +36,7 @@
 ## Graph and Tree
 
 * [BFS](Bfs)
+* [DFS](dfs)
 
 ## Dynamic Programming
 
