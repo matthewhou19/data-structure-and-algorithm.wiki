@@ -90,3 +90,17 @@ public class Main {
 * push()
 * search(Obejcet o)     // return int (index)
 *
+
+
+# Algorihtms
+
+stack 算法围绕着stack的两个特性
+
+1. 可存储
+2. 倒序   （20.Valid Parentheses)
+
+经典题型：
+
+## 打包  （忽略包内部的信息，只需要观测边界值）
+
+739. Daily Temperatures
