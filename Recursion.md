@@ -11,3 +11,22 @@ A recursive function should have the following properties so that it does not re
 2. A set of rules, also known as `recurrence relation` that reduces all other cases towards the base case.
 
 Note that there could be multiple places where the function may call itself.
+
+
+
+# Alogorithms
+
+## head - tail recursive
+
+344. Reverse String
+
+
+## head - head recursive
+
+
+24. Swap Nodes in Pairsc
+
+## 传递队尾element
+
+
+206.Reverse Linked List
