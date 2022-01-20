@@ -47,6 +47,18 @@ Never forget to take the time complexity of built-in operations into considerati
 * split("")   may return empty string in the array !!!
 
 
+## String transfer
+
+## String to int
+
+```java
+String s="200";  
+//Converting String into int using Integer.parseInt()  
+int i=Integer.parseInt(s);  
+```
+
+
+
 # Alternative
 
 1. If you did want your string to be mutable, you can convert it to ****a char ** **array** **.**
