@@ -30,3 +30,35 @@ Note that there could be multiple places where the function may call itself.
 
 
 206.Reverse Linked List
+
+
+## Memorization
+
+[Memoization](https://en.wikipedia.org/wiki/Memoization) is an optimization technique used primarily to **speed up** computer programs by **storing** the results of expensive function calls and returning the cached result when the same inputs occur again. (Source: wikipedia)
+
+```java
+import java.util.HashMap;
+
+public class Main {
+
+  HashMap<Integer, Integer> cache = new HashMap<Integer, Integer>();
+
+  private int fib(int N) {
+    if (cache.containsKey(N)) {
+      return cache.get(N);
+    }
+    int result;
+    if (N < 2) {
+      result = N;
+    } else {
+      result = fib(N-1) + fib(N-2);
+    }
+    // keep the result in cache.
+    cache.put(N, result);
+    return result;
+  }
+}
+```
+
+
+70. Climbing Stairs
