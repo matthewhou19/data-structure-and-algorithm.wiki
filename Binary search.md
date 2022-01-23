@@ -50,3 +50,30 @@ int binarySearch(int[] nums, int target){
 
 * Search for a unique value
 * Search for a unique condition
+
+  ```java
+  //69. Sqrt(x)
+  class Solution {
+      public int mySqrt(int x) {
+          // since mid * mid could be very large, we use long data type
+          long num;
+
+          if(x < 2) return x;
+         // initial condition
+          int left = 1;
+          int right = x / 2 + 1; 
+          while (left <= right) {
+              int mid = (left + right) / 2;
+              num =(long) mid * mid;
+              // when left == right, num == x, we move left to mid + 1, and return right
+              if (num > x) {
+                  right = mid - 1;
+              } else {
+                  left = mid + 1;
+              }
+
+          }
+          return right;
+      }
+  }
+  ```
