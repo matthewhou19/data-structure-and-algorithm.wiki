@@ -37,7 +37,15 @@
 
 * [BFS](Bfs)
 * [DFS](dfs)
+* 
+
+
+## IDEAS
+
 * [Recursion](recursion)
+* [Binary Search](Binary-search)
+
+
 
 ## Dynamic Programming
 
