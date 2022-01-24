@@ -77,3 +77,7 @@ int binarySearch(int[] nums, int target){
       }
   }
   ```
+
+## Template II
+
+左侧不要，只要右侧
