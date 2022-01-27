@@ -80,4 +80,30 @@ int binarySearch(int[] nums, int target){
 
 ## Template II
 
-左侧不要，只要右侧
+左侧+ 
+
+右侧不加
+
+
+最后只剩一个数
+
+
+如果左侧不加右侧加，则会由于除数总是round down的原因，出现mid永远到不了right的现象，因此会over time limit
+
+
+Template III
+
+左侧不加
+
+右侧也不加
+
+最后会剩下两个数
+
+再逐一考虑left和right
+
+
+
+
+
+34. Find First and Last Position of Element in Sorted Array
+    y用了三种template
