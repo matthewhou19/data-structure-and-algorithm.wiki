@@ -205,5 +205,18 @@ public static ListNode findMiddelPointOfSingleList(ListNode head){
 
 ## Linked list and recursion
 
-
 21. Merge Two Sorted Lists
+
+### Leap of faith
+
+```java
+public static IntList square(IntList L) {
+    if (L == null) {
+        return L;
+    } else {
+        IntList rest = square(L.rest);
+        IntList M = new IntList(L.first * L.first, rest);
+        return M;
+    }
+}
+```
