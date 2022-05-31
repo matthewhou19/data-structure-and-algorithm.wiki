@@ -39,13 +39,11 @@
 * [DFS](dfs)
 * 
 
-
 ## IDEAS
 
 * [Recursion](recursion)
 * [Binary Search](Binary-search)
-
-
+* [Window Slice](window-slice)
 
 ## Dynamic Programming
 
