@@ -68,5 +68,4 @@ When you meet a tree problem, ask yourself two questions: Can you determine some
 
 Or, you can think of the problem in this way: for a node in a tree, if you know the answer of its children, can you calculate the answer of that node? If the answer is yes, solving the problem recursively using a `bottom up` approach might be a good idea.
 
-
 ### Construct binary Tree from Traversal result
