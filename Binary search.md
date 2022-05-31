@@ -97,9 +97,12 @@ Template III
 34. Find First and Last Position of Element in Sorted Array
     y用了三种template
 
-
 ## Binary Search 的猜数字应用
-
 
 719. Find K-th Smallest Pair Distance
 720. Split Array Largest Sum
+
+
+## Binary Search getKth element
+
+[例题hard难度](https://leetcode.com/explore/learn/card/binary-search/146/more-practices-ii/1040)
