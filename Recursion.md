@@ -4,7 +4,6 @@
 
 The trick is that each time a recursive function calls itself, it reduces the given problem into subproblems. The recursion call continues until it reaches a point where the subproblem can be solved without further recursion.
 
-
 A recursive function should have the following properties so that it does not result in an infinite loop:
 
 1. A simple `base case` (or cases) — a terminating scenario that does not use recursion to produce an answer.
@@ -12,25 +11,19 @@ A recursive function should have the following properties so that it does not re
 
 Note that there could be multiple places where the function may call itself.
 
-
-
 # Alogorithms
 
 ## head - tail recursive
 
 344. Reverse String
 
-
 ## head - head recursive
-
 
 24. Swap Nodes in Pairsc
 
 ## 传递队尾element
 
-
 206.Reverse Linked List
-
 
 ## Memorization
 
@@ -60,5 +53,10 @@ public class Main {
 }
 ```
 
-
 70. Climbing Stairs
+
+
+## 序列化与recursion
+
+
+428. Serialize and Deserialize N-ary Tree
