@@ -4,7 +4,6 @@ Last-in-first-out Data Structure
 
 In a LIFO data structure, `the newest element added to the queue will be processed first`.
 
-
 # Implementation
 
 use dynamic Array(Arraylist) to implement stack
@@ -89,8 +88,7 @@ public class Main {
 * pop()
 * push()
 * search(Obejcet o)     // return int (index)
-*
-
+* 
 
 # Algorihtms
 
@@ -104,3 +102,4 @@ stack 算法围绕着stack的两个特性
 ## 打包  （忽略包内部的信息，只需要观测边界值）
 
 739. Daily Temperatures
+740. Largest Rectangle in Histogram

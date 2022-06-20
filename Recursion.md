@@ -55,8 +55,43 @@ public class Main {
 
 70. Climbing Stairs
 
-
 ## 序列化与recursion
 
-
 428. Serialize and Deserialize N-ary Tree
+
+## Devide and Conquer
+
+A divide-and-conquer algorithm works by ***recursively*** breaking the problem down into ***two*** or more subproblems of the same or related type, until these subproblems become simple enough to be solved directly [**[1]**](http://en.wikipedia.org/wiki/Divide-and-conquer_algorithm). Then one combines the results of subproblems to form the final solution.
+
+
+1.** Divide.** Divide the problem {S}**S** into a set of subproblems: \{S_1, S_2, ... S_n\}**{**S**1****,**S**2,**.**.**.**S**n****} where {n \geq 2}**n**≥**2**, *i.e.* there are usually more than one subproblem.
+
+2. **Conquer.** Solve each subproblem recursively.
+
+3.** Combine. **Combine the results of each subproblem.
+
+
+
+218. The Skyline Problem
+
+
+## Backtracking
+
+template
+
+```python
+def backtrack(candidate):
+    if find_solution(candidate):
+        output(candidate)
+        return
+  
+    # iterate all possible candidates.
+    for next_candidate in list_of_candidates:
+        if is_valid(next_candidate):
+            # try this partial candidate solution
+            place(next_candidate)
+            # given the candidate, explore further.
+            backtrack(next_candidate)
+            # backtrack
+            remove(next_candidate)
+```
