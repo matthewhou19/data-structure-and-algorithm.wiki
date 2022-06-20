@@ -70,10 +70,16 @@ Or, you can think of the problem in this way: for a node in a tree, if you know 
 
 ### Construct binary Tree from Traversal result
 
+* you can find the root of the tree from the end of the postorder traversal result
+* you can find the root of the tree from the start of the preorder  traversal result
+* then you can break the inorder traversal result into subtree
+* since postorder: LEFT → RIGHT → ROOT, so when we go in reverse order, we must construct the tree in the order of: ROOT → RIGHT → LEFT
+
+
+106. Construct Binary Tree from Inorder and Postorder Traversal
 
 
 
 ### index binary search
-
 
 240. Search a 2D Matrix II
