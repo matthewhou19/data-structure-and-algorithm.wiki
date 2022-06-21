@@ -33,3 +33,14 @@ An alternate approach is to change the meaning of our `id` array. In this strate
 * `isConnected` (and `find`): Requires root finding (worst case **Θ**(**N**)time).
 
 Performing **M**M operations takes **Θ**(**N**M)) time in the worst case. Again, this results in quadratic behavior if **M**M is proprtional to **N**N.
+
+
+
+### **Weighted quick union.**
+
+Rather than `connect(p, q)` making the root of `p` point to the root of `q`, we instead make the root of the smaller tree point to the root of the larger one. The tree’s *size* is the *number* of nodes, not the height of the tree. Results in tree heights of **lg**Nlg⁡N.
+
+* `connect`: Requires only one change to `id`, but also requires root finding (worst case **lg**Nlg⁡N time).
+* `isConnected` (and `find`): Requires root finding (worst case **lg**Nlg⁡N time).
+
+Warning: if the two trees have the same size, the book code has the opposite convention as quick union and sets the root of the second tree to point to the root of the first tree. This isn’t terribly important (you won’t be tested on trivial details like these).
