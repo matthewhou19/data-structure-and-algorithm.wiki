@@ -9,3 +9,16 @@
 * Number of elements N can be huge.
 
 * Number of method calls M can be huge.
+
+
+## Implementations
+
+
+### **Quick find.**
+
+This is the most natural solution, where each object is given an explicit number. Uses an array `id[]` of length N, where `id[i]` is the bucket number of object `i` (which is returned by `find(i)`). To connect two objects `p` and `q`, we set every object in `p`’s bucket to have `q`’s number.
+
+* `connect`: May require many changes to `id`. Takes Θ(N) time, as algorithm must iterate over the entire array.
+* `isConnected` (and `find`): take constant time.
+
+Performing **M**M operations takes **Θ**(**M**N)**time in the worst case. If **M**M is proportional to **N**N, this results in a **Θ**(**N**2**) runtime.
