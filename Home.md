@@ -15,12 +15,15 @@
   * [Algorithms](Linked-List#algorithms) | [Sentinel](Linked-list#sentinel) | [Find the Middel point](Linked-List#Find-the-middle-point) | [Reverse](Linked-List#Reverse) | [Rotate-right](Linked-List#rotate-right) | [Two Pointer](Linked-List#two-pointer)
 * [Queue](queue)
 * [Stack](stack)
+* [Disjoint Set](Disjoint-Set)
 
 ## Graph / Tree
 
 * [Two Dimensional Array](2D-Array)
 
 # Alogorithms
+
+**Algorthm Development.** Developing a good algorithm is an iterative process. We create a model of the problem, develop an algorithm, and revise the performance of the algorithm until it meets our needs.
 
 ## Maths
 
