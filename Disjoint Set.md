@@ -44,3 +44,8 @@ Rather than `connect(p, q)` making the root of `p` point to the root of `q`, we 
 * `isConnected` (and `find`): Requires root finding (worst case **lg**Nlg⁡N time).
 
 Warning: if the two trees have the same size, the book code has the opposite convention as quick union and sets the root of the second tree to point to the root of the first tree. This isn’t terribly important (you won’t be tested on trivial details like these).
+
+
+### **Weighted quick union with path compression.**
+
+When `find` is called, every node along the way is made to point at the root. Results in nearly flat trees. Making **M**M calls to union and find with **N**N objects results in no more than O(Mlog∗⁡N) array accesses, not counting the creation of the arrays. For any reasonable values of **N**N in this universe that we inhabit, log∗(N) is at most 5. It is possible to derive an even tighter bound, mentioned briefly in class (known as the [Ackerman function](https://en.wikipedia.org/wiki/Ackermann_function)).
