@@ -76,3 +76,27 @@ Or, you can think of the problem in this way: for a node in a tree, if you know 
 * since postorder: LEFT → RIGHT → ROOT, so when we go in reverse order, we must construct the tree in the order of: ROOT → RIGHT → LEFT
 
 106. Construct Binary Tree from Inorder and Postorder Traversal
+
+
+### TIPs
+
+---
+
+---
+
+
+
+**arms length base cases**
+
+```java
+static BST insert(BST T, Key ik) {
+  if (T == null)
+    return new BST(ik);
+  if (ik ≺ T.label()))
+    T.left = insert(T.left, ik);
+  else if (ik ≻ T.label())
+    T.right = insert(T.right, ik);
+  return T;
+}
+
+```
