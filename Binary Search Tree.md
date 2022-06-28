@@ -24,3 +24,13 @@ We have saveral methods to reduce the hight of the tree.
 
 
 ### Red Black tree is techonology we use BST to implement a 2- 3 tree.
+
+
+Any BST that maintains an isometry with a 2-3 tree has these properties:
+
+* No node has two red links (otherwise it’d be like a 4 node).
+* Every path from root to a leaf has same number of black links.
+* Red links lean left (idiosyncratic to our textbook), see [Red-Black Tree](http://en.wikipedia.org/wiki/Red%E2%80%93black_tree).
+* Also called a “left leaning red black binary search tree (LLRB)”.
+
+insert  delete  red black tree  just like  think about how a 2 -3 tree will do when inserting or deleting
