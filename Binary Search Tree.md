@@ -11,3 +11,15 @@ For every node X in the tree:
 * Every key in the left subtree is less than X’s key.
 * Every key in the right subtree is greater than X’s key.
 * **No duplicate keys allowed!**
+
+
+
+BST has potential performance issue if they are too tall. And the time complexity is depends on the hight of the tree.
+
+We have saveral methods to reduce the hight of the tree.
+
+* Rotate a node
+* B tree (2- 3 tree of  2-3-4 tree or even more  2 - 3- 4- .....-999- 1000 tree this acturely is the java treeSet implementation);
+
+
+### Red Black tree is techonology we use BST to implement a 2- 3 tree.

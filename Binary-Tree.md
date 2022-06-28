@@ -88,6 +88,8 @@ Or, you can think of the problem in this way: for a node in a tree, if you know 
 
 **arms length base cases**
 
+因为指针要在element前一步建立
+
 ```java
 static BST insert(BST T, Key ik) {
   if (T == null)

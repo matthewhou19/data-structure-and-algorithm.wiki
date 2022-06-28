@@ -9,17 +9,24 @@
 * [Array](Array)
 * [String](string) | [StringBuilder](String#StringBuilder)
 * [ArrayList](ArrayList)
-* [Binary Tree](binary-tree)  | [N-array Tree](N-array-Tree) | [Binary Search Tree](Binary-Search-Tree)
-* 
 * [Linked List](Linked-List) | [Singly Linked List](Linked-List#singly-linked-list) | [Doubly Linked List](Linked-List#doubly-linked-list)
   * [Algorithms](Linked-List#algorithms) | [Sentinel](Linked-list#sentinel) | [Find the Middel point](Linked-List#Find-the-middle-point) | [Reverse](Linked-List#Reverse) | [Rotate-right](Linked-List#rotate-right) | [Two Pointer](Linked-List#two-pointer)
 * [Queue](queue)
 * [Stack](stack)
-* [Disjoint Set](Disjoint-Set)
+* 
 
 ## Graph / Tree
 
 * [Two Dimensional Array](2D-Array)
+* [Binary Tree](binary-tree)  | [N-array Tree](N-array-Tree) | [Binary Search Tree](Binary-Search-Tree)
+* 
+* [Disjoint Set](Disjoint-Set)
+
+
+## Hash
+
+
+
 
 # Alogorithms
 
