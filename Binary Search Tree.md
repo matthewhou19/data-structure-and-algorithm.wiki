@@ -19,8 +19,7 @@ BST has potential performance issue if they are too tall. And the time complexit
 We have saveral methods to reduce the hight of the tree.
 
 * Rotate a node
-
-  ![1656445145094](image/Binary Search Tree/1656445145094.png)
+  if (root.left hight > root.right hight) then we can rotate the root to the right , that can reduce the hight of root.left by 1 and increase the hight of root.right by 1. That make the tree more "balence".
 * B tree (2- 3 tree of  2-3-4 tree or even more  2 - 3- 4- .....-999- 1000 tree this acturely is the java treeSet implementation);
 
 
