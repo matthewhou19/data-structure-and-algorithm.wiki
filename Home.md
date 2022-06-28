@@ -23,8 +23,9 @@
 * [Disjoint Set](Disjoint-Set)
 
 
-## Hash
+## Hashing
 
+* [Hashing](Hashing)
 
 
 
