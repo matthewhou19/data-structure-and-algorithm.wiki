@@ -7,6 +7,16 @@ We use hashing techniche to help us search items in collection by its key.
 
 ### HashTable
 
+* resizing array
+* external chaining
+* loader factor
+* get hashcode() and modulo
+
+
 
 
 ### hashcode() function
+
+java requires every object provide a method tha covert object to hashcode
+
+hashcode()  equal()  一同更改
