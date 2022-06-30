@@ -26,6 +26,37 @@ There are some other solutions for iterative traversal which can reduce the spac
 
 > 在递归method中加入一个标志层数的parameter 。 example:leetcode 102
 
+
+
+### Use Visitor Pattern to implement Traversal 
+
+```java
+void preorderTraverse(Tree<Label> T, Action<Label> whatToDo) {
+   if (T == null) { return; }
+   whatToDo.visit(T); /* before we hard coded a print */
+   preorderTraverse(T.left, whatToDo);
+   preorderTraverse(T.right, whatToDo);
+}
+
+interface Action<Label> {
+   void visit(Tree<Label> T);
+}
+
+class FindPig implements Action<String> {
+   boolean found = false;
+   @Override
+   void visit(Tree<String> T) {
+      if ("pig".equals(T.label))
+         { found = true; }
+   }
+}
+
+preorderTraverse(someTree, new FindPig());
+
+
+
+```
+
 ## Algorithms
 
 ### "Top-down" Solution of recursive
@@ -77,14 +108,11 @@ Or, you can think of the problem in this way: for a node in a tree, if you know 
 
 106. Construct Binary Tree from Inorder and Postorder Traversal
 
-
 ### TIPs
 
 ---
 
 ---
-
-
 
 **arms length base cases**
 
