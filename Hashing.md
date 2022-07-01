@@ -24,3 +24,7 @@ The key idea of Hash Table is to use a hash function to `map keys to buckets`. T
 java requires every object provide a method tha covert object to hashcode
 
 hashcode()  equal()  一同更改
+
+* 如果所有的hashcode为同一数字的倍数，那么hashcode在hashtable上的分布就会变得极其不平衡
+* 如果object是可变的， 那么hashcode最好是地址
+* 如果hashcode通过乘积的累加会很大，超过了Max_value那么就会产生溢出
