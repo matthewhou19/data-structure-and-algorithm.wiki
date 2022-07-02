@@ -36,3 +36,54 @@ A Heap has the following properties:
 * The maximum/minimum value in the Heap can be obtained with O(1)**O**(**1**) time complexity.
 
 We use array to represent a heap.
+
+
+### Insertion
+
+1. add the element to the end
+2. swim the last element until to his proper location
+
+**Swim**
+
+1. is top ?
+2. is right location?
+3. swap
+4. swim the parent index
+
+
+### Deletion
+
+1. swap the last element to the head
+2. delete the last element
+3. sink the head element
+
+**Sink**
+
+1. is tail?
+2. is right location?
+3. swap
+4. sink the child index
+
+
+
+## Built in PriorityQueue
+
+### Initial
+
+```java
+// In Java, a Heap is represented by a Priority Queue
+import java.util.Collections;
+import java.util.PriorityQueue;
+import java.util.Arrays;
+
+// Construct an empty Min Heap
+PriorityQueue<Integer> minHeap = new PriorityQueue<>();
+
+// Construct an empty Max Heap
+PriorityQueue<Integer> maxHeap = new PriorityQueue<>(Collections.reverseOrder());
+
+// Construct a Heap with initial elements. 
+// This process is named "Heapify".
+// The Heap is a Min Heap
+PriorityQueue<Integer> heapWithValues= new PriorityQueue<>(Arrays.asList(3, 1, 2));  // O(n))
+```
