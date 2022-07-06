@@ -20,7 +20,8 @@
 * [Two Dimensional Array](2D-Array)
 * [Binary Tree](binary-tree)  | [N-array Tree](N-array-Tree) | [Binary Search Tree](Binary-Search-Tree)
 * [Heap](Heap)
-* [Disjoint Set](Disjoint-Set)
+* [Disjoint Set](Disjoint-Set)、
+* [Graph](Graph)
 
 ## Hashing
 

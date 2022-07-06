@@ -4,8 +4,10 @@ Instead of using the entire key, represent entire key by a smaller value. In Jav
 
 We use hashing techniche to help us search items in collection by its key.
 
-### HashTable
+`Hash Table` is a data structure which organizes data using `hash functions` in order to support `quick insertion and search`. In this article, we will take a look at the principle of the hash table.
 
+
+### HashTable
 
 The key idea of Hash Table is to use a hash function to `map keys to buckets`. To be more specific,
 
@@ -13,6 +15,13 @@ The key idea of Hash Table is to use a hash function to `map keys to buckets`. T
 2. When we want to search for a key, the hash table will use the `same` hash function to find the corresponding bucket and search only in the specific bucket.
 
 
+A **collision** resolution algorithm should solve the following questions:
+
+1. How to organize the values in the same bucket?
+2. What if too many values are assigned to the same bucket?
+3. How to search for a target value in a specific bucket?
+
+Typically, if N is constant and small, we can simply use an `array` to store keys in the same bucket. If N is variable or large, we might need to use `height-balanced binary search tree` instead.
 
 * resizing array
 * external chaining

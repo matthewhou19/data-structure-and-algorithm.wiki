@@ -1,0 +1,103 @@
+## Types
+
+* Directed
+* Undirected
+* Cyclic
+* Acyclic
+* With Edge Labels
+
+## Terminology
+
+
+
+* Set of vertices, a.k.a. nodes.
+* Set of edges: Pairs of vertices.
+* Vertices with an edge between are adjacent.
+* Optional: Vertices or edges may have labels (or weights).
+* A path is a sequence of vertices connected by edges.
+* A cycle is a path whose first and last vertices are the same.
+* A graph with a cycle is ‘cyclic’.
+* Two vertices are connected if there is a path between them. If all vertices are connected, we say the graph is connected.
+
+
+
+## Some Graph-Processing Problems
+
+
+s-t Path. Is there a path between vertices s and t?
+
+Shortest s-t Path. What is the shortest path between vertices s and t?
+
+Cycle. Does the graph contain any cycles?
+
+Euler Tour. Is there a cycle that uses every edge exactly once?
+
+Hamilton Tour. Is there a cycle that uses every vertex exactly once?
+
+Connectivity. Is the graph connected, i.e. is there a path between all vertex pairs?
+
+Biconnectivity. Is there a vertex whose removal disconnects the graph?
+
+Planarity. Can you draw the graph on a piece of paper with no crossing edges?
+
+Isomorphism. Are two graphs isomorphic (the same graph in disguise)?
+
+
+## Graph Representations
+
+
+Common convention: Number nodes irrespective of label, and use number throughout the graph implementation. To lookup a vertex by label, use a Map<Label, Integer>.
+
+Graph Interface
+
+```java
+public class Graph {
+  public Graph(int V):               //Create empty graph with v vertices
+  public void addEdge(int v, int w): //add an edge v-w
+  Iterable<Integer> adj(int v):      //vertices adjacent to v
+  int V():                           //number of vertices
+  int E():                          // number of edges
+}
+```
+
+
+1. matrix representation Θ(N2)
+2. Edge Sets: Collection of all edges.   {(0, 1), (0, 2), (1, 2)}
+
+
+Representation 3: Adjacency lists.
+
+* Common approach: Maintain array of lists indexed by vertex number.
+* Most popular approach for representing graphs.
+
+
+How to interpret: No matter what “shape” of increasingly complex graphs we generate, as V and E grow, the runtime will always grow exactly as Θ(V + E).
+
+* Example shape 1: Very sparse graph where E grows very slowly, e.g. every vertex is connected to its square: 2 - 4, 3 - 9, 4 - 16, 5 - 25, etc.
+  * E  is Θ(sqrt(V)). Runtime is Θ(V + sqrt(V)), which is just Θ(V).
+* Example shape 2: Very dense graph where E grows very quickly, e.g. every vertex connected to every other.
+
+E is Θ(V2). Runtime is Θ(V + V2), which is just Θ(V2).
+
+```java
+public class Graph {
+	private final int V;  private List<Integer>[] adj;
+
+	public Graph(int V) {
+    	    this.V = V;
+    	    adj = (List<Integer>[]) new ArrayList[V];
+    	    for (int v = 0; v < V; v++) {
+             adj[v] = new ArrayList<Integer>();
+         }
+	} 
+
+	public void addEdge(int v, int w) {
+         adj[v].add(w);   adj[w].add(v);
+	}
+
+	public Iterable<Integer> adj(int v) {
+        return adj[v];
+	}
+}
+
+```

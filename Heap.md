@@ -87,3 +87,5 @@ PriorityQueue<Integer> maxHeap = new PriorityQueue<>(Collections.reverseOrder())
 // The Heap is a Min Heap
 PriorityQueue<Integer> heapWithValues= new PriorityQueue<>(Arrays.asList(3, 1, 2));  // O(n))
 ```
+
+java pq 没法设定容量，初始设定从小到大
