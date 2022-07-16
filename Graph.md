@@ -8,8 +8,6 @@
 
 ## Terminology
 
-
-
 * Set of vertices, a.k.a. nodes.
 * Set of edges: Pairs of vertices.
 * Vertices with an edge between are adjacent.
@@ -19,10 +17,7 @@
 * A graph with a cycle is ‘cyclic’.
 * Two vertices are connected if there is a path between them. If all vertices are connected, we say the graph is connected.
 
-
-
 ## Some Graph-Processing Problems
-
 
 s-t Path. Is there a path between vertices s and t?
 
@@ -42,9 +37,7 @@ Planarity. Can you draw the graph on a piece of paper with no crossing edges?
 
 Isomorphism. Are two graphs isomorphic (the same graph in disguise)?
 
-
 ## Graph Representations
-
 
 Common convention: Number nodes irrespective of label, and use number throughout the graph implementation. To lookup a vertex by label, use a Map<Label, Integer>.
 
@@ -60,16 +53,13 @@ public class Graph {
 }
 ```
 
-
 1. matrix representation Θ(N2)
 2. Edge Sets: Collection of all edges.   {(0, 1), (0, 2), (1, 2)}
-
 
 Representation 3: Adjacency lists.
 
 * Common approach: Maintain array of lists indexed by vertex number.
 * Most popular approach for representing graphs.
-
 
 How to interpret: No matter what “shape” of increasingly complex graphs we generate, as V and E grow, the runtime will always grow exactly as Θ(V + E).
 
@@ -102,7 +92,9 @@ public class Graph {
 
 ```
 
-## Traversal  
+## Problems
+
+### Traversal
 
 common design pattern in graph
 
@@ -118,3 +110,33 @@ public class Path {
 }
 
 ```
+
+#### DFS
+
+1. preorder
+2. postorder
+3. postorder and topological sort
+
+   Precisely, a topological sort is  **a graph traversal in which each node v is visited only after all its dependencies are visited** . A topological ordering is possible if and only if the graph has no directed cycles, that is, if it is a **directed acyclic graph** (DAG).
+
+### Shortest path
+
+1. unweighted graph   Bfs
+2. weighted graph  Dijkstra’s Algorithm to get all the path from a to all the position
+3. When you have a direction when you start. We can optimize the dijkstra's performance by use A*  algo
+   A* use a heurestic distance add to the distance to the orginal location. The key of the h(v) is never overestimate.
+
+### Minimum Spanning Tree
+
+#### Definition
+
+* Is connected.
+* Is acyclic.
+* Includes all of the vertices.
+* has  minimum total weight
+
+Idea 
+
+1. cut property
+2. prim's algorithms
+3. kruskal's Demo
