@@ -37,6 +37,7 @@
   * 622.Design Circular Queue
   * 142.Linked List Cycle II
 * 
+* 
 
 ## Array
 
@@ -53,6 +54,7 @@
 * [Recursion](recursion)
 * [Binary Search](Binary-search)
 * [Window Slice](window-slice)
+* [Sort](Sort)
 
 ## Dynamic Programming
 
