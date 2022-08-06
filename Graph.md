@@ -119,23 +119,31 @@ public class Path {
 
    Precisely, a topological sort is  **a graph traversal in which each node v is visited only after all its dependencies are visited** . A topological ordering is possible if and only if the graph has no directed cycles, that is, if it is a **directed acyclic graph** (DAG).
 
+**DFS question:**
+
+1. traverse all vertices
+2. find if path exists
+3. find all path between two vertices
+   Use a LinkedList to remember all the vertices has been traversed, and use backtrack
+
+
 ### Shortest path
 
 1. unweighted graph   Bfs
-2. weighted graph  Dijkstra’s Algorithm to get all the path from a to all the position
+2. weighted graph  Dijkstra’s Algorithm to get all the path from a to all the position  (use pair in pq)
 3. When you have a direction when you start. We can optimize the dijkstra's performance by use A*  algo
    A* use a heurestic distance add to the distance to the orginal location. The key of the h(v) is never overestimate.
 
 ### Minimum Spanning Tree
 
-#### Definition
+**Definition:**
 
 * Is connected.
 * Is acyclic.
 * Includes all of the vertices.
 * has  minimum total weight
 
-Idea 
+Idea :
 
 1. cut property
 2. prim's algorithms

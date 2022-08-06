@@ -1,7 +1,3 @@
-# Programming Language
-
-## Java
-
 # Data Structures
 
 ## Linear
