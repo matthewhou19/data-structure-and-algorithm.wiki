@@ -1,17 +1,16 @@
 # Sort
 
-
 |                | Memory    | Compares    | Notes                             | Stable? |
 | -------------- | --------- | ----------- | --------------------------------- | ------- |
 | Heapsort       | Θ(1)     | Θ(N log N) | Bad caching (61C)                 | No      |
 | Insertion      | Θ(1)     | Θ(N * N)   | Best for almost sorted and N < 15 | Yes     |
 | Mergesort      | Θ(N)     | Θ(N log N) | Fastest stable sort               | Yes     |
 | Quicksort LTHS | Θ(log N) | Θ(N log N) | Fastest sort                      | No      |
+| Bubble Sort    | O(N * N)  | O(1)        | really slow                       | Yes     |
 
 ## Fundamentals of Sorting
 
 The fundamental problem of sorting is all about ordering a collection of items. How you order these items is entirely based on the method of comparison.
-
 
 ```java
 import java.util.Arrays;
@@ -35,10 +34,7 @@ public class StringCompare implements Comparator<String> {
 }
 ```
 
-
 ### **Inversion**
-
-
 
 An important concept in sorting is  **inversions** . An inversion in a sequence is defined as a pair of elements that are out of order with respect to the ordering relation. To understand this idea better, let's consider our earlier string example, where the ordering relation was defined by the length of the string:
 
@@ -61,28 +57,40 @@ There are two valid sorts for this sequence:
 
 We consider (1) to be a stable sort since the equal elements “hello” and “world” are kept in the same relative order as the original sequence.
 
-
-
 ## **Selection Sort**
-
 
 Traverse the whole array to find the smallest element.  Runtime : O(N * N)
 
 Suppose you had to sort a pile of books by their weight, with the heaviest book on the bottom and the lightest book on the top. One reasonable method of sorting is to go through your books, find the heaviest book, and then place that at the bottom. After that, you can then find the next heaviest book in the remaining pile of books and place that on top of the heaviest book. You can continue this approach until you have a sorted pile of books. This concept is exactly what the selection sort does.
 
+## Bubble Sort
+
+Bubble sort proceeds to consider two adjacent elements at a time. If these two adjacent elements are out of order (in this case, the left element is strictly greater than the right element), bubble sort will swap them. It then proceeds to the next pair of adjacent elements. In the first pass of bubble sort, it will process every set of adjacent elements in the collection once, making swaps as necessary. The core idea of bubble sort is it will repeat this process until no more swaps are made in a single pass, which means the list is sorted.
+
+
+In terms of the running time of the algorithm, bubble sort’s runtime is entirely based on the number of passes it must make in the array until it’s sorted. If the array has n**n** elements, each pass will consider (n - 1)**(**n**−**1**)** pairs. In the worst case, when the minimum element is at the end of the list, it will take (n - 1)**(**n**−**1**)** passes to get it to the proper place at the front of the list, and then one more additional pass to determine that no more swaps are needed. Bubble sort, as a result, has worst case runtime of O(n^2)**O**(**n**2**)**. The space complexity of bubble sort is O(1)**O**(**1**).
+
 ## heap sort
 
-
-
-
 ## Merge Sort
-
-
 
 ## Insertion Sort
 
 
+Every time we encounter a book that is lighter than the book above it, we'll move the book up until it is in its appropriate place. Repeating this for the entire pile of books, we will get the books in sorted order.
 
+This is the core intuition behind insertion sort. Given a collection of integers, you can sort the list by proceeding from the start of the list, and every time you encounter an element that is out of order, you can continuously swap places with previous elements until it is inserted in its correct relative location based on what you’ve processed thus far.
+
+
+In terms of efficiency of this approach, the worst possible input is a reversed list, where every element has to be inserted at the very beginning of the list, which leads to a total of 1 + 2 + \ldots + (n - 1)**1**+**2**+**…**+**(**n**−**1**)** or O(n^2)**O**(**n**2**)** swaps. The space complexity of insertion sort is O(1)**O**(**1**). All operations are performed in-place.
+
+Despite the O(n^2)**O**(**n**2**)** time complexity, in practice, there are a couple of advantages to insertion sort.
+
+For one, it is a  **stable sort** . By design of its implementation, we will never swap an element later in the list with an equal element earlier in the list. But more importantly, there are cases where insertion sort may actually be the best sort.
+
+Generally, on almost sorted arrays where the number of inversions is relatively small compared to the size of the array, insertion sort will be quite fast since the number of swaps required will be low on almost sorted arrays.
+
+Next, insertion sort can also be the best choice on small arrays. This is more of an empirical observation based on experiments, but it is one that you should be aware of. Many sorting functions have a quick check for the size of the collection and if that value is below a threshold, the program will default to insertion sort.
 
 ## Quick Sort
 
@@ -92,7 +100,6 @@ Theoretical analysis:
 * Worst case: Θ(N2)
 * Randomly chosen array case: Θ(N log N) expected
 
-
 ### Challenge
 
 If pivot always lands somewhere “good”, Quicksort is Θ(N log N). However, the very rare Θ(N2) cases do happen in practice, e.g.
@@ -100,14 +107,11 @@ If pivot always lands somewhere “good”, Quicksort is Θ(N log N). However, t
 * Bad ordering: Array already in sorted order.
 * Bad elements: Array with all duplicates.
 
-
-
 How to optimal ?
 
 1. shuffle be quick sort
 2. select left most element as pivot
 3. use  TH algorithms to partition
-
 
 |                            | Pivot Selection Strategy | PartitionAlgorithmcol | Worst Case Avoidance Strategy | Time to sort 1000 arrays of 10000 ints |
 | -------------------------- | ------------------------ | --------------------- | ----------------------------- | -------------------------------------- |
@@ -116,13 +120,11 @@ How to optimal ?
 | Quicksort LTHS             | Leftmost                 | Tony Hoare            | Shuffle                       | 1.7 seconds                            |
 | **Quicksort PickTH** | Exact Median             | **Tony Hoare**  | **Exact Median**        | 10.0 seconds                           |
 
-
 ### Quick Select
 
 Use Tony Hoare Partition
 
-Worst asymptotic performance Θ(N2) occurs if array is in sorted order. 
-
+Worst asymptotic performance Θ(N2) occurs if array is in sorted order.
 
 ## Sort Algoritms Bound
 
@@ -140,26 +142,21 @@ Proof:
 
 * 5 * 5 * 5 * 5 * 5
 
-
 We have that N! > (N/2)N/2
 
 * Taking the log of both sides, we have that log(N!) > log((N/2)N/2).
 * Bringing down the exponent we have that log(N!) > N/2 log(N/2).
 * Discarding the unnecessary constant, we have log(N!) ∈ Ω(N log (N/2)).
 * From there, we have that log(N!) ∈ Ω(N log N).
-
-
 * log(N!) = log(N) + log(N-1) + log(N-2) + …. + log(1)
 * N log N = log(N) + log(N) + log(N) + … log(N)
 * Therefore N log N ∈ Ω(log(N!))
-
 
 Let TUCS be the asymptotically fastest possible comparison sorting algorithm, possibly yet to be discovered.
 
 * Worst case run-time of TUCS, R(N) is O(N log N). Why?
 * Worst case run-time of TUCS, R(N) is also Ω(N).
   * Have to at least look at every item.
-
 
 How many questions would you need to ask to definitely solve the generalized “puppy, cat, dog” problem for N items?
 
