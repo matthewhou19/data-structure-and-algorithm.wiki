@@ -1,12 +1,14 @@
 # Sort
 
-|                | Memory    | Compares    | Notes                             | Stable? |
-| -------------- | --------- | ----------- | --------------------------------- | ------- |
-| Heapsort       | Θ(1)     | Θ(N log N) | Bad caching (61C)                 | No      |
-| Insertion      | Θ(1)     | Θ(N * N)   | Best for almost sorted and N < 15 | Yes     |
-| Mergesort      | Θ(N)     | Θ(N log N) | Fastest stable sort               | Yes     |
-| Quicksort LTHS | Θ(log N) | Θ(N log N) | Fastest sort                      | No      |
-| Bubble Sort    | O(N * N)  | O(1)        | really slow                       | Yes     |
+|                | Memory          | Compares    | Notes                                                                          | Stable? |
+| -------------- | --------------- | ----------- | ------------------------------------------------------------------------------ | ------- |
+| Heapsort       | Θ(1)           | Θ(N log N) | Bad caching (61C)                                                              | No      |
+| Insertion      | Θ(1)           | Θ(N * N)   | Best for almost sorted and N < 15                                              | Yes     |
+| Mergesort      | Θ(N)           | Θ(N log N) | Fastest stable sort                                                            | Yes     |
+| Quicksort LTHS | Θ(log N)       | Θ(N log N) | Fastest sort                                                                   | No      |
+| Bubble Sort    | O(N * N)        | O(1)        | really slow                                                                    | Yes     |
+| counting sort  | O(N + K)        | O(N + K)    | only works for characters or integer(large range of Integer will become slow) | Yes     |
+| radix sort     | O(w * N + W *K) | O(N + K)    | works for String and large Integer                                             | Yes     |
 
 ## Fundamentals of Sorting
 
@@ -67,11 +69,9 @@ Suppose you had to sort a pile of books by their weight, with the heaviest book 
 
 Bubble sort proceeds to consider two adjacent elements at a time. If these two adjacent elements are out of order (in this case, the left element is strictly greater than the right element), bubble sort will swap them. It then proceeds to the next pair of adjacent elements. In the first pass of bubble sort, it will process every set of adjacent elements in the collection once, making swaps as necessary. The core idea of bubble sort is it will repeat this process until no more swaps are made in a single pass, which means the list is sorted.
 
-
 In terms of the running time of the algorithm, bubble sort’s runtime is entirely based on the number of passes it must make in the array until it’s sorted. If the array has n**n** elements, each pass will consider (n - 1)**(**n**−**1**)** pairs. In the worst case, when the minimum element is at the end of the list, it will take (n - 1)**(**n**−**1**)** passes to get it to the proper place at the front of the list, and then one more additional pass to determine that no more swaps are needed. Bubble sort, as a result, has worst case runtime of O(n^2)**O**(**n**2**)**. The space complexity of bubble sort is O(1)**O**(**1**).
 
 ## heap sort
-
 
 The key idea for in-place heapsort involves a balance of two central ideas:
 (a) Building a heap from an unsorted array through a “bottom-up heapification” process, and
@@ -110,11 +110,9 @@ In terms of space complexity, since we are treating the input array as a heap an
 
 ## Insertion Sort
 
-
 Every time we encounter a book that is lighter than the book above it, we'll move the book up until it is in its appropriate place. Repeating this for the entire pile of books, we will get the books in sorted order.
 
 This is the core intuition behind insertion sort. Given a collection of integers, you can sort the list by proceeding from the start of the list, and every time you encounter an element that is out of order, you can continuously swap places with previous elements until it is inserted in its correct relative location based on what you’ve processed thus far.
-
 
 In terms of efficiency of this approach, the worst possible input is a reversed list, where every element has to be inserted at the very beginning of the list, which leads to a total of 1 + 2 + \ldots + (n - 1)**1**+**2**+**…**+**(**n**−**1**)** or O(n^2)**O**(**n**2**)** swaps. The space complexity of insertion sort is O(1)**O**(**1**). All operations are performed in-place.
 

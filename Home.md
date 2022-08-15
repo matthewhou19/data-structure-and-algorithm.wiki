@@ -23,6 +23,10 @@
 
 * [Hashing](Hashing)
 
+## Trie
+
+[Trie](Trie)
+
 # Alogorithms
 
 **Algorthm Development.** Developing a good algorithm is an iterative process. We create a model of the problem, develop an algorithm, and revise the performance of the algorithm until it meets our needs.
