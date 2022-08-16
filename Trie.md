@@ -35,7 +35,7 @@ public interface Trie {
 
     public String longestPrefixOf(String  word);
 
-    public List<String> keysWithPrefix(String prefix);
+    public Set<String> keysWithPrefix(String prefix);
 }
 ```
 
